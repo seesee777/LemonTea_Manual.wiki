@@ -1,1 +1,1 @@
-Welcome to the LemonTea_Manual wiki!
+This is the first page!
