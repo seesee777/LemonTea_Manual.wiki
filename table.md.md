@@ -1,6 +1,5 @@
-
-
-| <div style="width: 32pt"> ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/01.png) </div> | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/02.png) | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/03.png) | | |
-|---|---|---|---|---|
-| ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/01.png) | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/01.png) | ![简体中文](../assets/images/01.png) | → | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/10.png) |
-| ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/01.png) | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/01.png) | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/01.png) | | |
+| <div style="width: 32pt"> </div> | <div style="width: 32pt"> </div> | <div style="width: 32pt"> </div> | | <div style="width: 32pt"> </div> |
+|:---:|:---:|:---:|:---:|:---:|
+| ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/01.png) | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/02.png) | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/03.png) | 工作台 | |
+| ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/04.png) | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/05.png) | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/06.png) | → | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/10.png) |
+| ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/07.png) | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/08.png) | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/09.png) | craft table | |
