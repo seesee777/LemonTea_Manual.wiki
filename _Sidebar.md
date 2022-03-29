@@ -3,4 +3,4 @@
 * [Test for HTML](sprite.html)
 * [Test for table](table.md)
 <!-- 必须用绝对路径 -->
-* [Test for table2](https://github.com/seesee777/LemonTea_Manual/wiki/pages/table)
+* [Test for table2](https://github.com/seesee777/LemonTea_Manual/wiki/pages/table.md)
