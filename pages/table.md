@@ -4,7 +4,15 @@
 | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/04.png) | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/05.png) | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/06.png) | → | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/10.png) |
 | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/07.png) | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/08.png) | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/09.png) | craft table | |
 
-[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png|height=64px|width=64px]]
+**绝对路径：**
+![烈焰棒](https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png)
+[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png|height=64px|width=64px]|烈焰棒]
+
+**相对路径：**
+<figure><img src="assets/icons/01.png"><figcaption>烈焰棒</figcaption></figure>
+<figure><img src="assets/icons/01.png"></figure> 
+<img src="assets/icons/01.png">
+
 
 | <div style="width: 32px"> </div> | <div style="width: 32px"> </div> | <div style="width: 32px"> </div> | | <div style="width: 32px"> </div> |
 |:---:|:---:|:---:|:---:|:---:|
