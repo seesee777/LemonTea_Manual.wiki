@@ -1,3 +1,31 @@
+# table
+
+<table>
+    <tablebody>
+        <tr>
+            <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png|height=48px|width=48px]]</td>
+            <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png|height=48px|width=48px]]</td>
+            <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png|height=48px|width=48px]]</td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png|height=48px|width=48px]]</td>
+            <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png|height=48px|width=48px]]</td>
+            <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png|height=48px|width=48px]]</td>
+            <td> → </td>
+            <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png|height=48px|width=48px]]</td>
+        </tr>
+        <tr>
+            <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png|height=48px|width=48px]]</td>
+            <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png|height=48px|width=48px]]</td>
+            <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png|height=48px|width=48px]]</td>
+            <td></td>
+            <td></td>
+        </tr>
+    </tablebody>
+</table>
+
 | <div style="width: 32px"> </div> | <div style="width: 32px"> </div> | <div style="width: 32px"> </div> | | <div style="width: 32px"> </div> |
 |:---:|:---:|:---:|:---:|:---:|
 | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/01.png) | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/02.png) | ![简体中文](https://github.com/seesee777/LemonTea_Manual/blob/dev_mul_lan/assets/images/03.png) | 工作台 | |
@@ -23,3 +51,4 @@
 | <figure><img src="assets/icons/01.png"><figcaption>烈焰棒</figcaption></figure> | ![简体中文](/assets/icons/02.png) | ![简体中文](/assets/icons/03.png) | 工作台 | |
 | ![简体中文](/assets/icons/04.png) | ![简体中文](/assets/icons/05.png) | ![简体中文](/assets/icons/06.png) | → | ![简体中文](/assets/icons/10.png) |
 | ![简体中文](/assets/icons/07.png) | ![简体中文](/assets/icons/08.png) | ![简体中文](/assets/icons/09.png) | craft table | |
+
