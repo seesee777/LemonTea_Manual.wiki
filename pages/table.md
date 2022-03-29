@@ -1,20 +1,9 @@
 # table
 
-<style type="text/css">
-    .box{
-        width: 32px;
-        height: 32px;
-        background: url(../assets/images/InvSprite.webp) no-repeat -224px -992px; 
-        scale: 200;
-    }
-</style>
-
-<br>
-
 <table>
     <tablebody>
         <tr>
-            <td><div class="box"></div></td>
+            <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png|height=48px|width=48px|"烈焰棒"]]</td>
             <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/02.png|height=48px|width=48px]]</td>
             <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/03.png|height=48px|width=48px]]</td>
             <td></td>
