@@ -7,15 +7,15 @@
 **绝对路径：**
 
 ![烈焰棒](https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png)
-
+<br>
 [[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png|height=64px|width=64px]|烈焰棒]
 
 **相对路径：**
 
 <figure><img src="assets/icons/01.png"><figcaption>烈焰棒</figcaption></figure>
-
+<br>
 <figure><img src="assets/icons/01.png"></figure> 
-
+<br>
 <img src="assets/icons/01.png">
 
 
