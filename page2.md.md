@@ -1,3 +1,6 @@
+<<Warn(string)>>
+
+
 test for sprite:
 
 <style type="text/css">
