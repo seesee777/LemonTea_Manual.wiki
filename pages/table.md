@@ -12,11 +12,11 @@
 
 **相对路径：**
 
-<figure><img src="assets/icons/01.png"><figcaption>烈焰棒</figcaption></figure>
-<br>
-<figure><img src="assets/icons/01.png"></figure> 
-<br>
-<img src="assets/icons/01.png">
+1. <figure><img src="assets/icons/01.png"><figcaption>烈焰棒</figcaption></figure>
+1. <figure><img src="assets/icons/01.png"></figure> 
+1. <img src="assets/icons/01.png">
+1. [](assets/icons/01.png "烈焰棒")
+1. [[assets/icons/01.png|烈焰棒]]
 
 
 | <div style="width: 32px"> </div> | <div style="width: 32px"> </div> | <div style="width: 32px"> </div> | | <div style="width: 32px"> </div> |
