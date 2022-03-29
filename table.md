@@ -3,25 +3,25 @@
 <table>
     <tablebody>
         <tr>
-            <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png|height=48px|width=48px|"烈焰棒"]]</td>
+            <td><img src="assets/icons/01.png"></td>
             <td><img src="assets/icons/02.png"></td>
             <td><img src="assets/icons/03.png"></td>
-            <td></td>
-            <td></td>
+            <td colspan="2"></td>
         </tr>
         <tr>
             <td><img src="assets/icons/04.png"></td>
             <td><img src="assets/icons/05.png"></td>
             <td><img src="assets/icons/06.png"></td>
             <td> → </td>
-            <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/10.png|height=48px|width=48px]]</td>
+            <!-- <td><div><img src="assets/icons/10.png" style="background:gray; width:32px; height:32px"></div></td> -->
+            <!-- <td><div style="background:gray; width:40px; height:40px"><img src="assets/icons/10.png" width="32px" height="32px"></div></td> -->
+            <td><div style="background:gray; width:36px; height:36px; text-align:center"><img src="assets/icons/10.png" ></div></td>
         </tr>
         <tr>
-            <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/07.png|height=48px|width=48px]]</td>
-            <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/08.png|height=48px|width=48px]]</td>
-            <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/09.png|height=48px|width=48px]]</td>
-            <td></td>
-            <td></td>
+            <td><img src="assets/icons/07.png"></td>
+            <td><img src="assets/icons/08.png"></td>
+            <td><img src="assets/icons/09.png"></td>
+            <td colspan="2"></td>
         </tr>
     </tablebody>
 </table>
@@ -35,7 +35,7 @@
 **绝对路径：**
 
 1. ![烈焰棒](https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png)
-1. [[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png|height=48px|width=48px]]
+2. [[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png|height=48px|width=48px]]
 
 **相对路径：**
 
