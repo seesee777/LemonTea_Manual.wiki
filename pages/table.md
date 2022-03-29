@@ -1,5 +1,7 @@
 # table
 
+<br>
+
 <table>
     <tablebody>
         <tr>
@@ -25,6 +27,8 @@
         </tr>
     </tablebody>
 </table>
+
+<br>
 
 | <div style="width: 32px"> </div> | <div style="width: 32px"> </div> | <div style="width: 32px"> </div> | | <div style="width: 32px"> </div> |
 |:---:|:---:|:---:|:---:|:---:|
