@@ -7,7 +7,7 @@
 **绝对路径：**
 
 1. ![烈焰棒](https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png)
-1. [[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png|height=64px|width=64px]]
+1. [[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png|height=48px|width=48px]]
 
 **相对路径：**
 
