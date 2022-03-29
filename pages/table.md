@@ -4,15 +4,15 @@
     <tablebody>
         <tr>
             <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/01.png|height=48px|width=48px|"烈焰棒"]]</td>
-            <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/02.png|height=48px|width=48px]]</td>
-            <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/03.png|height=48px|width=48px]]</td>
+            <td><img src="assets/icons/02.png"></td>
+            <td><img src="assets/icons/03.png"></td>
             <td></td>
             <td></td>
         </tr>
         <tr>
-            <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/04.png|height=48px|width=48px]]</td>
-            <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/05.png|height=48px|width=48px]]</td>
-            <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/06.png|height=48px|width=48px]]</td>
+            <td><img src="assets/icons/04.png"></td>
+            <td><img src="assets/icons/05.png"></td>
+            <td><img src="assets/icons/06.png"></td>
             <td> → </td>
             <td>[[https://github.com/seesee777/LemonTea_Manual/wiki/assets/icons/10.png|height=48px|width=48px]]</td>
         </tr>
