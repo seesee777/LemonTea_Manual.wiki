@@ -1,4 +1,6 @@
 * folder
+  * [file1](file1)
+  * [file2](file2)
   * subfolder
     * [file1](file1.md)
     * [sub/file1](/subfolder/file1.md)
