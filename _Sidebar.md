@@ -1,4 +1,4 @@
-* folder
+* [HOME](Home)
   * [file1](file1)
   * [file2](file2)
   * subfolder

@@ -1,1 +1,3 @@
-subsubfolder/file1.md
+sub
+    subfolder
+        file1.md
