@@ -1,11 +1,4 @@
 * [HOME](Home)
-  * [file1](file1)
-  * [file2](file2)
-  * subfolder
-    * [file1](file1.md)
-    * [sub/file1](/subfolder/file1.md)
-    * [sub/sub/file1](/subfolder/subsubfolder/file1.md)
-    * subsubfolder
-      * [file1](file1.md)
-      * [file1](/subfolder/subsubfolder/file1)
-      * [file2](file2.md)
+  * [Englist](summary_en-us)
+  * [中文简体](summary_zh-cn)
+  * [中文繁體](summary_zh-tw)
