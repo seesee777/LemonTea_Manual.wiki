@@ -1,1 +1,1 @@
-HOME in English
+HOME
