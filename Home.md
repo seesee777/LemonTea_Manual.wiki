@@ -1,7 +1,6 @@
 # Lemon Tea | 柠檬茶 | 檸檬茶
 
 
-
 ### Overview 综述 綜述
 
 This is a \<MINECRAFT\> Datapack designed to speeds up player development in Survival Mode.
@@ -11,7 +10,6 @@ This is a \<MINECRAFT\> Datapack designed to speeds up player development in Sur
 這是一個《當個創世神》的數據包：可以加快玩家在“生存模式”中的发展速度。
 
 
-
 ### Language 语言 語言
 
 [English Manual](home_en-us)
@@ -19,3 +17,9 @@ This is a \<MINECRAFT\> Datapack designed to speeds up player development in Sur
 [中文简体用户手冊](home_zh-cn)
 
 [中文繁體用戶手冊](home_zh-tw)
+
+
+### Thanks 鸣谢 鳴謝
+
+
+### Donate 赞助 贊助
