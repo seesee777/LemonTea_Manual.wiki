@@ -1,2 +1,2 @@
 * [語言](Home)
-* [主頁](home_zh-tw)
+* [目錄](home_zh-tw)

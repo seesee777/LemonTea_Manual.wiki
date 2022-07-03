@@ -1,2 +1,2 @@
 * [Language](Home)
-* [Home](home_en-us)
+* [Contents](home_en-us)
