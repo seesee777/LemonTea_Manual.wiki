@@ -15,11 +15,11 @@ This is a \<MINECRAFT\> Datapack designed to speeds up player development in Sur
 
 ### Language 语言 語言
 
-[English Manual](content_en-us)
+[English Manual](content__en-us)
 
-[中文简体用户手冊](content_zh-cn)
+[中文简体用户手冊](content__zh-cn)
 
-[中文繁體用戶手冊](content_zh-tw)
+[中文繁體用戶手冊](content__zh-tw)
 
 
 ### Thanks 鸣谢 鳴謝
