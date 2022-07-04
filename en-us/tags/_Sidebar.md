@@ -1,6 +1,6 @@
 * [Language](Home)
 
-* [Contents](content_en-us)
+* [Contents](content__en-us)
   * [Tags](index__tags__en_us)
   	* [Colored Bed](tag__bed__en_us)
   	* [Colored Carpet](tag__carpet__en_us)

@@ -1,6 +1,6 @@
 * [語言](Home)
 
-* [目錄](content_zh-tw)
+* [目錄](content__zh-tw)
   * [標籤集](index__tags__zh_tw)
 	* [彩色床](tag__bed__zh_tw)
 	* [彩色地毯](tag__carpet__zh_tw)

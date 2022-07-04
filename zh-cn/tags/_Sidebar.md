@@ -1,6 +1,6 @@
 * [语言](Home)
 
-* [目录](content_zh-cn)
+* [目录](content__zh-cn)
   * [标签集](index__tags__zh_cn)
 	* [染色床](tag__bed__zh_cn)
 	* [染色地毯](tag__carpet__zh_cn)
